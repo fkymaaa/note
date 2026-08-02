@@ -61,31 +61,12 @@ markdown_extensions:
   - pymdownx.tasklist:
       custom_checkbox: true
   - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+      emoji_index: material.extensions.emoji.twemoji
+      emoji_generator: material.extensions.emoji.to_svg
 
 plugins:
   - search
   - glightbox
-  - redirects:
-      redirect_maps:
-        certifications/aws-saa/Analytics.md: certifications/aws-saa/analytics/index.md
-        certifications/aws-saa/ApplicationIntegration.md: certifications/aws-saa/application-integration/index.md
-        certifications/aws-saa/ArchitectureStrategy.md: certifications/aws-saa/architecture-strategy/index.md
-        certifications/aws-saa/Blockchain.md: certifications/aws-saa/blockchain/index.md
-        certifications/aws-saa/CloudFinancialManagement.md: certifications/aws-saa/cloud-financial-management/index.md
-        certifications/aws-saa/Compute.md: certifications/aws-saa/compute/index.md
-        certifications/aws-saa/Containers.md: certifications/aws-saa/containers/index.md
-        certifications/aws-saa/Database.md: certifications/aws-saa/database/index.md
-        certifications/aws-saa/DeveloperTools.md: certifications/aws-saa/developer-tools/index.md
-        certifications/aws-saa/MachineLearning.md: certifications/aws-saa/machine-learning/index.md
-        certifications/aws-saa/ManagementAndGovernance.md: certifications/aws-saa/management-and-governance/index.md
-        certifications/aws-saa/MediaServices.md: certifications/aws-saa/media-services/index.md
-        certifications/aws-saa/MigrationAndTransfer.md: certifications/aws-saa/migration-and-transfer/index.md
-        certifications/aws-saa/Networking.md: certifications/aws-saa/networking-and-content-delivery/index.md
-        certifications/aws-saa/SecurityIdentityAndCompliance.md: certifications/aws-saa/security-identity-and-compliance/index.md
-        certifications/aws-saa/Storage.md: certifications/aws-saa/storage/index.md
-        certifications/aws-saa/WebAndMobileFrontEnd.md: certifications/aws-saa/web-and-mobile-front-end/index.md
   - git-revision-date-localized:
       fallback_to_build_date: true
       locale: ja
@@ -117,7 +98,6 @@ nav:
   - Home: index.md
   - プラットフォーム:
       - platform/index.md
-      - k8s: platform/k8s.md
       - コンテナ:
           - 概要: platform/containers.md
           - 基本コマンド: platform/containers/docker-commands.md
@@ -126,28 +106,76 @@ nav:
           - Docker（旧まとめ）: infra/docker.md
       - 仮想化: platform/virtualization.md
       - インフラ(旧): infra/index.md
+  - Kubernetes:
+      - kubernetes/index.md
+      - 概要: kubernetes/overview.md
+      - 主要リソース: kubernetes/resources.md
+      - ネットワーク: kubernetes/network.md
+      - ストレージ: kubernetes/storage.md
+      - 運用メモ: kubernetes/operations.md
   - インフラ基盤:
       - infra-base/index.md
       - OS: infra-base/os.md
       - ネットワーク: infra-base/network.md
+      - ストレージ: infra-base/storage.md
       - セキュリティ: infra-base/security.md
       - ハードウェア: infra-base/hardware.md
   - クラウド:
       - cloud/index.md
-      - 3大クラウド: cloud/three-clouds.md
-      - IaC: cloud/iac.md
-      - 可観測性: cloud/observability.md
-  - Certifications:
-      - 認定資格 一覧: certifications/index.md
-      - AWS-SAA 項目一覧: certifications/aws-saa/index.md
+      - AWSサービス:
+          - 概要: cloud/aws-services/index.md
+          - コンピューティング: cloud/aws-services/compute.md
+          - ネットワーク: cloud/aws-services/network.md
+          - ストレージ: cloud/aws-services/storage.md
+          - コンテナ: cloud/aws-services/containers.md
+          - セキュリティ: cloud/aws-services/security.md
+          - データベース: cloud/aws-services/database.md
+          - サーバーレス: cloud/aws-services/serverless.md
+          - 監視・運用: cloud/aws-services/operations.md
+      - IaC:
+          - 概要: cloud/iac.md
+          - Terraform: cloud/iac/terraform.md
+          - Terraform テンプレート:
+              - 概要: cloud/iac/terraform-templates.md
+              - 大規模向け: cloud/iac/terraform-templates-large-scale.md
+              - 最小構成: cloud/iac/terraform-templates-minimal.md
+          - CloudFormation: cloud/iac/cloudformation.md
+          - CloudFormation テンプレート: cloud/iac/cloudformation-templates.md
+      - 可観測性:
+          - 概要: cloud/observability.md
+          - ログ: cloud/observability/logs.md
+          - メトリクス: cloud/observability/metrics.md
+          - トレース: cloud/observability/traces.md
+          - アラート: cloud/observability/alerting.md
+          - SLI / SLO: cloud/observability/sli-slo.md
   - DevOps:
       - devops/index.md
-      - CI/CD: devops/cicd.md
-      - 開発手法: devops/methodology.md
-      - ツール: tools/index.md
-      - Git: tools/git.md
+      - CI/CD:
+          - 概要: devops/cicd.md
+          - GitHub Actions: devops/cicd/github-actions.md
+          - Argo CD: devops/cicd/argo-cd.md
+      - 開発手法:
+          - 概要: devops/methodology.md
+          - アジャイル: devops/methodology/agile.md
+          - スクラム: devops/methodology/scrum.md
+          - カンバン: devops/methodology/kanban.md
+          - Git 戦略: devops/methodology/git-strategy.md
+      - ツール:
+          - 概要: tools/index.md
+          - Linux コマンド:
+              - 基本: tools/linux-basic.md
+              - 応用: tools/linux-advanced.md
+          - AWS CLI: tools/aws-cli.md
+          - Git: tools/git.md
   - ミドルウェア:
       - middleware/index.md
+      - データベース:
+          - 概要: middleware/database.md
+          - SQL基礎: middleware/database/sql-basics.md
+          - 運用: middleware/database/operations.md
+          - AWSでの扱い: middleware/database/aws.md
+      - APIゲートウェイ: middleware/api-gateway.md
+      - Nginx: middleware/nginx.md
   - 言語:
       - language/index.md
       - Python: language/python.md
@@ -155,5 +183,3 @@ nav:
       - errors/index.md
       - Terraform: errors/terraform.md
       - その他CLI: errors/cli.md
-  - その他:
-      - 404: 404.md

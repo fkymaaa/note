@@ -4,6 +4,17 @@ title: Kubernetes (k8s)
 
 # Kubernetes (k8s)
 
-このセクションでは Kubernetes の基礎、運用、周辺ツールを扱います。
+Kubernetes は独立セクションへ移動した。
 
-> 今後の予定例: 基本用語、マニフェスト、コントローラ、ネットワーク、ストレージ、セキュリティ、Helm、kops/kubeadm/マネージドサービス など。
+## 移動先
+
+- [Kubernetes トップ](../kubernetes/index.md)
+- [概要](../kubernetes/overview.md)
+- [主要リソース](../kubernetes/resources.md)
+- [ネットワーク](../kubernetes/network.md)
+- [ストレージ](../kubernetes/storage.md)
+- [運用メモ](../kubernetes/operations.md)
+
+## メモ
+
+Platform セクションでは「実行基盤の一要素」として扱い、Kubernetes 自体の内容は独立管理する。
