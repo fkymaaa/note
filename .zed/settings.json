@@ -1,0 +1,13 @@
+{
+  "lsp": {
+    "yaml-language-server": {
+      "settings": {
+        "yaml": {
+          "customTags": [
+            "!!python/name scalar"
+          ]
+        }
+      }
+    }
+  }
+}
