@@ -2,690 +2,290 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://wan0ri.github.io/note/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/404/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/analytics/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/analytics/Athena/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/analytics/DataExchange/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/analytics/DataPipeline/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/analytics/EMR/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/analytics/Glue/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/analytics/Kinesis/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/analytics/LakeFormation/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/analytics/MSK/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/analytics/OpenSearchService/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/analytics/QuickSight/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/application-integration/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/application-integration/AppFlow/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/application-integration/EventBridge/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/application-integration/MQ/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/application-integration/SNS/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/application-integration/SQS/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/application-integration/StepFunctions/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/architecture-strategy/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/architecture-strategy/WellArchitectedTool/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/blockchain/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/blockchain/QLDB/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/cloud-financial-management/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/cloud-financial-management/Budgets/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/cloud-financial-management/CostAndUsageReport/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/cloud-financial-management/CostExplorer/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/cloud-financial-management/SavingsPlanss/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/compute/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/compute/AutoScaling/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/compute/Batch/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/compute/ComputeOptimizer/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/compute/EC2/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/compute/EC2AutoScaling/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/compute/ElasticBeanstalk/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/compute/Lambda/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/compute/Outposts/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/compute/ServerlessApplicationRepository/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/compute/VMwareCloudOnAWS/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/compute/Wavelength/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/containers/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/containers/ElasticContainerRegistry/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/containers/ElasticContainerService/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/containers/ElasticKubernetesService/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/containers/Fargate/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/database/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/database/Aurora/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/database/DocumentDB/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/database/DynamoDB/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/database/ElastiCache/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/database/Keyspaces/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/database/Neptune/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/database/RDS/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/database/Redshift/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/developer-tools/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/developer-tools/CLI/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/machine-learning/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/machine-learning/Comprehend/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/machine-learning/Forecast/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/machine-learning/FraudDetector/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/machine-learning/Kendra/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/machine-learning/Lex/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/machine-learning/Polly/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/machine-learning/Rekognition/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/machine-learning/SageMaker/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/machine-learning/Textract/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/machine-learning/Transcribe/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/machine-learning/Translate/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/management-and-governance/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/management-and-governance/CloudFormation/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/management-and-governance/CloudTrail/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/management-and-governance/CloudWatch/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/management-and-governance/Config/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/management-and-governance/ControlTower/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/management-and-governance/Grafana/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/management-and-governance/HealthDashboard/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/management-and-governance/LicenseManager/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/management-and-governance/ManagementConsole/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/management-and-governance/Organizations/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/management-and-governance/Prometheus/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/management-and-governance/Proton/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/management-and-governance/ServiceCatalog/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/management-and-governance/SystemsManager/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/management-and-governance/TrustedAdvisor/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/media-services/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/media-services/ElasticTranscoder/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/media-services/KinesisVideoStreams/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/migration-and-transfer/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/migration-and-transfer/ApplicationDiscoveryService/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/migration-and-transfer/DMS/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/migration-and-transfer/DataSync/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/migration-and-transfer/MGN/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/migration-and-transfer/MigrationHub/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/migration-and-transfer/TransferFamily/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/networking-and-content-delivery/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/networking-and-content-delivery/CloudFront/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/networking-and-content-delivery/DirectConnect/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/networking-and-content-delivery/ELB/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/networking-and-content-delivery/GlobalAccelerator/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/networking-and-content-delivery/PrivateLink/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/networking-and-content-delivery/Route53/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/networking-and-content-delivery/TransitGateway/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/networking-and-content-delivery/VPC/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/networking-and-content-delivery/VPN/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/security-identity-and-compliance/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/security-identity-and-compliance/ACM/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/security-identity-and-compliance/Artifact/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/security-identity-and-compliance/AuditManager/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/security-identity-and-compliance/CloudHSM/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/security-identity-and-compliance/Cognito/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/security-identity-and-compliance/Detective/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/security-identity-and-compliance/DirectoryService/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/security-identity-and-compliance/FirewallManager/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/security-identity-and-compliance/GuardDuty/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/security-identity-and-compliance/IAMIdentityCenter/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/security-identity-and-compliance/IdentityandAccessManagement/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/security-identity-and-compliance/Inspector/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/security-identity-and-compliance/KeyManagementService/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/security-identity-and-compliance/Macie/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/security-identity-and-compliance/NetworkFirewall/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/security-identity-and-compliance/ResourceAccessManager/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/security-identity-and-compliance/SecretsManager/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/security-identity-and-compliance/SecurityHub/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/security-identity-and-compliance/Shield/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/security-identity-and-compliance/WAF/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/storage/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/storage/Backup/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/storage/ElasticBlockStore/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/storage/ElasticFileSystem/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/storage/FSx/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/storage/S3Glacier/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/storage/SimpleStorageService/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/storage/SnowFamily/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/storage/StorageGateway/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/web-and-mobile-front-end/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/web-and-mobile-front-end/APIGateway/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/web-and-mobile-front-end/Amplify/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/web-and-mobile-front-end/AppSync/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/web-and-mobile-front-end/DeviceFarm/</loc>
-         <lastmod>2026-01-09</lastmod>
-    </url>
-    <url>
-         <loc>https://wan0ri.github.io/note/certifications/aws-saa/web-and-mobile-front-end/Pinpoint/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/cloud/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/cloud/iac/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/cloud/observability/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
-         <loc>https://wan0ri.github.io/note/cloud/three-clouds/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <loc>https://wan0ri.github.io/note/cloud/aws-services/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/cloud/aws-services/compute/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/cloud/aws-services/containers/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/cloud/aws-services/database/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/cloud/aws-services/network/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/cloud/aws-services/operations/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/cloud/aws-services/security/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/cloud/aws-services/serverless/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/cloud/aws-services/storage/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/cloud/iac/cloudformation-templates/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/cloud/iac/cloudformation/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/cloud/iac/terraform-templates-large-scale/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/cloud/iac/terraform-templates-minimal/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/cloud/iac/terraform-templates/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/cloud/iac/terraform/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/cloud/observability/alerting/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/cloud/observability/logs/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/cloud/observability/metrics/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/cloud/observability/sli-slo/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/cloud/observability/traces/</loc>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/devops/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/devops/cicd/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/devops/methodology/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/devops/cicd/argo-cd/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/devops/cicd/github-actions/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/devops/methodology/agile/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/devops/methodology/git-strategy/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/devops/methodology/kanban/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/devops/methodology/scrum/</loc>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/errors/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/errors/cli/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/errors/terraform/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/infra/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/infra/docker/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/infra-base/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/infra-base/hardware/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/infra-base/network/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/infra-base/os/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/infra-base/security/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/infra-base/storage/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/kubernetes/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/kubernetes/network/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/kubernetes/operations/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/kubernetes/overview/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/kubernetes/resources/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/kubernetes/storage/</loc>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/language/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/language/python/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/middleware/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/middleware/api-gateway/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/middleware/database/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/middleware/nginx/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/middleware/database/aws/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/middleware/database/operations/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/middleware/database/sql-basics/</loc>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/platform/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/platform/containers/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/platform/k8s/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/platform/virtualization/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/platform/containers/compose/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/platform/containers/docker-commands/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/platform/containers/image-build/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/tools/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/tools/aws-cli/</loc>
+         <lastmod>2026-08-02</lastmod>
     </url>
     <url>
          <loc>https://wan0ri.github.io/note/tools/git/</loc>
-         <lastmod>2026-01-09</lastmod>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/tools/linux-advanced/</loc>
+         <lastmod>2026-08-02</lastmod>
+    </url>
+    <url>
+         <loc>https://wan0ri.github.io/note/tools/linux-basic/</loc>
+         <lastmod>2026-08-02</lastmod>
     </url>
 </urlset>
