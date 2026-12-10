@@ -1,7 +1,7 @@
-site_name: wan0ri Note
+site_name: fkymaaa Note
 site_description: 個人用テックノート
-site_url: https://wan0ri.github.io/note/
-site_author: wan0ri
+site_url: https://fkymaaa.github.io/note/
+site_author: fkymaaa
 
 hooks:
   - hooks.py
@@ -38,8 +38,8 @@ theme:
     logo: material/notebook
     repo: fontawesome/brands/github
 
-repo_url: https://github.com/wan0ri/note
-repo_name: wan0ri/note
+repo_url: https://github.com/fkymaaa/note
+repo_name: fkymaaa/note
 edit_uri: edit/main/docs/
 
 markdown_extensions:
@@ -83,7 +83,7 @@ extra:
   generator: false
   social:
     - icon: material/github
-      link: https://github.com/wan0ri
+      link: https://github.com/fkymaaa
       name: GitHub
   consent:
     actions:

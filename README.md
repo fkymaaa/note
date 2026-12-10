@@ -3,7 +3,7 @@
 個人用テックノート（MkDocs + Material）。  
 学習や業務で得た知見を素早く検索・参照できることを目的に、上部タブでセクションを整理しています。
 
-- デプロイ先: https://wan0ri.github.io/note/
+- デプロイ先: https://fkymaaa.github.io/note/
 - テーマ: mkdocs-material（日本語化、タブナビ、ダーク/ライト切替対応）
 - 主なセクション:
   - プラットフォーム（k8s/コンテナ/仮想化）、

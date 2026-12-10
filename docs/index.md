@@ -4,7 +4,7 @@ hide:
   - toc
 ---
 
-## wan0ri Note とは？
+## fkymaaa Note とは？
 
 私が業務や学習から得た技術的な知見を、カンニングペーパー形式で記録した技術ノートです。
 
@@ -51,4 +51,4 @@ hide:
 
 まとめているもので記載の誤りありましたら、以下公開しているリポジトリの Pull Request から問い合わせをお願い致します。
 
-<https://github.com/wan0ri/note/pulls>
+<https://github.com/fkymaaa/note/pulls>
